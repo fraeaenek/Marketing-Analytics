@@ -4,7 +4,7 @@
 ## Table of Contents
 - [Project Overview](#project-overview)
 - [Data Sources](#data-sources)
-- [Marketing Analytics Presentation](#marketing-analytics-presentation)
+- [Marketing Analytics Presentation](#marketing-analytics-presentation-click-here-to-see-the-powerpoint-presentation)
 ### Project Overview
 This project aims to conduct a comprehensive analysis of the company's recent marketing initiatives to diagnose the reasons for declining customer engagement and conversion rates. The final objective is to deliver a data-driven strategy to optimize future campaigns and drive growth.
 
