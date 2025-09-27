@@ -4,7 +4,7 @@
 ## Table of Contents
 - [Project Overview](#project-overview)
 - [Data Sources](#data-sources)
-- [Marketing Analytics Presentation and Recommendations](#marketing-analytics-presentation)
+- [Marketing Analytics Presentation](#marketing-analytics-presentation)
 ### Project Overview
 This project aims to conduct a comprehensive analysis of the company's recent marketing initiatives to diagnose the reasons for declining customer engagement and conversion rates. The final objective is to deliver a data-driven strategy to optimize future campaigns and drive growth.
 
@@ -36,7 +36,7 @@ In the initial data preparation phase, I performed the following tasks:
 4. Score Bucketing: It also groups the raw VADER scores into buckets (e.g., '0.5 to 1.0' for strongly positive) for easier analysis.
 5. Output: Finally, it displays a sample of the results and saves the enriched data (with the new sentiment columns) to a new [CSV file](https://github.com/fraeaenek/Marketing_Analytics/blob/main/fact_customer_reviews_with_sentiment.csv).
 
-### [Marketing Analytics Presentation](https://github.com/fraeaenek/Marketing_Analytics/blob/main/project_MarketingAnalytics.pptx)
+### Marketing Analytics Presentation [click here to see the Powerpoint presentation](https://github.com/fraeaenek/Marketing_Analytics/blob/main/project_MarketingAnalytics.pptx)
 The presentation provides an overview of key business performance insights. It highlights three main areas:
 1. Conversion Rates
 2. Customer Engagement
