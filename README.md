@@ -15,7 +15,7 @@ This project aims to conduct a comprehensive analysis of the company's recent ma
 
 - SQL Server - Data Cleaning
 - Python - Sentiment Analysis
-- Power BI - Building an Interactive Dashboard
+- Power BI - Building [an Interactive Dashboard](https://github.com/fraeaenek/Marketing_Analytics/blob/main/project_MarketingAnalytics.pbix)
 
 ### Data Cleaning [click here to see SQL file](https://github.com/fraeaenek/Marketing_Analytics/blob/main/data_cleaning.sql)
 In the initial data preparation phase, I performed the following tasks:
