@@ -9,7 +9,7 @@
 This project aims to conduct a comprehensive analysis of the company's recent marketing initiatives to diagnose the reasons for declining customer engagement and conversion rates. The final objective is to deliver a data-driven strategy to optimize future campaigns and drive growth.
 
 ### Data Sources
-[Marketing Data](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver16&tabs=ssms): The primary datased used for this analysis is the 'AdventureWorks2022.bak' file, containing detailed information about company's marketing performance.
+[Marketing Data](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver16&tabs=ssms): The primary datased used for this analysis is the ['AdventureWorksDW2022.bak'](https://github.com/Microsoft/sql-server-samples/releases/download/adventureworks/AdventureWorksDW2022.bak) file, containing detailed information about company's marketing performance.
 
 ### Tools
 
